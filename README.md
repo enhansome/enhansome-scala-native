@@ -37,27 +37,27 @@
 
 ## Build Tools
 
-* [Mill](https://github.com/com-lihaoyi/mill) ⭐ 2,806 | 🐛 247 | 🌐 Scala | 📅 2026-11-28 - Build tool striving for simplicity, inspired by [Bazel](https://www.bazel.build/).
+* [Mill](https://github.com/com-lihaoyi/mill) ⭐ 2,805 | 🐛 246 | 🌐 Scala | 📅 2026-11-28 - Build tool striving for simplicity, inspired by [Bazel](https://www.bazel.build/).
 * [Bloop](https://github.com/scalacenter/bloop) ⭐ 944 | 🐛 46 | 🌐 Scala | 📅 2026-11-27 - Scala build server and command-line tool for fast developer workflows.
-* [Seed](https://github.com/tindzk/seed) ⭐ 237 | 🐛 24 | 🌐 Scala | 📅 2020-12-11 - Build tool based on Bloop. Focuses on user experience and cross-platform builds, inspired by [Cargo](https://github.com/rust-lang/cargo) ⭐ 15,817 | 🐛 1,729 | 🌐 Rust | 📅 2026-11-28.
+* [Seed](https://github.com/tindzk/seed) ⭐ 237 | 🐛 24 | 🌐 Scala | 📅 2020-12-11 - Build tool based on Bloop. Focuses on user experience and cross-platform builds, inspired by [Cargo](https://github.com/rust-lang/cargo) ⭐ 15,826 | 🐛 1,730 | 🌐 Rust | 📅 2026-11-28.
 * [sbt](https://www.scala-sbt.org/) - Scala's standard build tool.
 
 ## Functional Programming
 
-* [Cats](https://github.com/typelevel/cats) ⭐ 5,475 | 🐛 278 | 🌐 Scala | 📅 2026-11-24 - Abstractions for functional programming in Scala.
+* [Cats](https://github.com/typelevel/cats) ⭐ 5,476 | 🐛 278 | 🌐 Scala | 📅 2026-11-24 - Abstractions for functional programming in Scala.
 * [scalaz](https://github.com/scalaz/scalaz) ⭐ 4,670 | 🐛 158 | 🌐 Scala | 📅 2026-11-26 - Type classes and instances for data structures.
 * [Shapeless](https://github.com/milessabin/shapeless) ⭐ 3,401 | 🐛 32 | 🌐 Scala | 📅 2026-11-27 - Library for generic programming.
-* [chimney](https://github.com/scalalandio/chimney) ⭐ 1,257 | 🐛 9 | 🌐 Scala | 📅 2026-11-26 - Boilerplate-free data transformations.
+* [chimney](https://github.com/scalalandio/chimney) ⭐ 1,257 | 🐛 5 | 🌐 Scala | 📅 2026-11-29 - Boilerplate-free data transformations.
 * [Squants](https://github.com/typelevel/squants) ⭐ 930 | 🐛 69 | 🌐 Scala | 📅 2026-11-26 - DSL for quantities, units of measure and dimensional analysis.
-* [Quicklens](https://github.com/softwaremill/quicklens) ⭐ 852 | 🐛 44 | 🌐 Scala | 📅 2026-11-20 - Modify deeply nested case class fields.
+* [Quicklens](https://github.com/softwaremill/quicklens) ⭐ 852 | 🐛 45 | 🌐 Scala | 📅 2026-11-29 - Modify deeply nested case class fields.
 * [SourceCode](https://github.com/lihaoyi/sourcecode) ⭐ 544 | 🐛 31 | 🌐 Scala | 📅 2026-11-24 - Implicits providing meta data similar to `__LINE__` in C.
 * [PPrint](https://github.com/lihaoyi/PPrint) ⭐ 247 | 🐛 23 | 🌐 Scala | 📅 2026-05-28 - Pretty-print values and types.
-* [reactify](https://github.com/outr/reactify) ⭐ 95 | 🐛 13 | 🌐 Scala | 📅 2026-11-23 - Functional Reactive Programming framework for Scala.
+* [reactify](https://github.com/outr/reactify) ⭐ 95 | 🐛 14 | 🌐 Scala | 📅 2026-11-29 - Functional Reactive Programming framework for Scala.
 * [nobox](https://github.com/xuwei-k/nobox) ⭐ 33 | 🐛 0 | 🌐 Scala | 📅 2026-11-28 - Immutable primitive array wrapper without boxing.
 
 ## Unit Tests
 
-* [ScalaCheck](https://github.com/typelevel/scalacheck) ⭐ 1,962 | 🐛 74 | 🌐 Scala | 📅 2026-11-28 - Property-based testing for Scala.
+* [ScalaCheck](https://github.com/typelevel/scalacheck) ⭐ 1,963 | 🐛 73 | 🌐 Scala | 📅 2026-11-29 - Property-based testing for Scala.
 * [ScalaTest](https://github.com/scalatest/scalatest) ⭐ 1,170 | 🐛 547 | 🌐 Scala | 📅 2026-11-08 - Testing library.
 * [specs2](https://github.com/etorreborre/specs2) ⭐ 736 | 🐛 0 | 🌐 Scala | 📅 2026-11-27 - Software Specifications for Scala.
 * [µTest](https://github.com/lihaoyi/utest) ⭐ 508 | 🐛 21 | 🌐 Scala | 📅 2026-01-22 - Library for unit tests.
@@ -70,13 +70,13 @@
 
 ## Bindings
 
-* [libui](https://github.com/lolgab/scalaui) ⭐ 77 | 🐛 1 | 🌐 Scala | 📅 2026-11-14 - GUI framework based on [libui](https://github.com/andlabs/libui) ⭐ 10,892 | 🐛 250 | 🌐 C | 📅 2024-05-29.
+* [libui](https://github.com/lolgab/scalaui) ⭐ 77 | 🐛 1 | 🌐 Scala | 📅 2026-11-14 - GUI framework based on [libui](https://github.com/andlabs/libui) ⭐ 10,891 | 🐛 250 | 🌐 C | 📅 2024-05-29.
 * [SDL2 and OpenGL](https://github.com/regb/scalanative-graphics-bindings) ⭐ 45 | 🐛 3 | 🌐 Scala | 📅 2022-08-02 - Bindings for the graphical frameworks [SDL2](https://www.libsdl.org/) and [OpenGL](https://www.opengl.org).
 * [BLAS](https://github.com/ekrich/sblas) ⭐ 39 | 🐛 2 | 🌐 Scala | 📅 2026-11-19 - Bindings for [BLAS](http://www.netlib.org/blas/), a library for Linear Algebra.
 * [Gtk+](https://github.com/jokade/scalanative-gtk) ⭐ 28 | 🐛 1 | 🌐 Scala | 📅 2020-10-11 - Bindings for the [GTK+](https://www.gtk.org/) graphical toolkit.
 * [Cocoa](https://github.com/jokade/scalanative-cocoa) ⭐ 22 | 🐛 7 | 🌐 Scala | 📅 2023-04-11 - Bindings for the macOS graphical framework [Cocoa](https://en.wikipedia.org/wiki/Cocoa_\(API\)).
-* [cmark](https://github.com/sparsetech/cmark-scala) ⭐ 16 | 🐛 0 | 🌐 Scala | 📅 2021-09-14 - Bindings for the [cmark](https://github.com/commonmark/cmark) ⭐ 2,054 | 🐛 88 | 🌐 C | 📅 2026-11-28 CommonMark parser library.
-* [libuv](https://github.com/TimothyKlim/scala-native-libuv) ⭐ 10 | 🐛 0 | 🌐 Scala | 📅 2017-04-29 - Bindings for [libuv](https://github.com/libuv/libuv) ⭐ 27,359 | 🐛 290 | 🌐 C | 📅 2026-11-25, a library for asynchronous I/O.
+* [cmark](https://github.com/sparsetech/cmark-scala) ⭐ 16 | 🐛 0 | 🌐 Scala | 📅 2021-09-14 - Bindings for the [cmark](https://github.com/commonmark/cmark) ⭐ 2,055 | 🐛 88 | 🌐 C | 📅 2026-11-28 CommonMark parser library.
+* [libuv](https://github.com/TimothyKlim/scala-native-libuv) ⭐ 10 | 🐛 0 | 🌐 Scala | 📅 2017-04-29 - Bindings for [libuv](https://github.com/libuv/libuv) ⭐ 27,361 | 🐛 292 | 🌐 C | 📅 2026-11-25, a library for asynchronous I/O.
 * [Qt](https://github.com/jokade/scalanative-qt5) ⭐ 9 | 🐛 0 | 🌐 Scala | 📅 2020-01-06 - Bindings for [Qt](https://www.qt.io).
 * [ncurses](https://github.com/edadma/ncurses) ⭐ 9 | 🐛 1 | 🌐 Scala | 📅 2025-02-16 - Bindings for the [GNU Ncurses Library](https://www.gnu.org/software/ncurses/).
 * [GNU Scientific Library](https://github.com/ruivieira/scala-gsl) ⭐ 3 | 🐛 0 | 🌐 Scala | 📅 2017-10-18 - Bindings for [GNU Scientific Library (GSL)](https://www.gnu.org/software/gsl).
@@ -92,16 +92,16 @@
 
 ## File Formats and Parsers
 
-* [ScalaPB](https://github.com/scalapb/ScalaPB) ⭐ 1,341 | 🐛 27 | 🌐 Scala | 📅 2026-11-28 - [Protocol Buffer](https://developers.google.com/protocol-buffers/) compiler for Scala.
+* [ScalaPB](https://github.com/scalapb/ScalaPB) ⭐ 1,341 | 🐛 8 | 🌐 Scala | 📅 2026-11-29 - [Protocol Buffer](https://developers.google.com/protocol-buffers/) compiler for Scala.
   * [scalapb-argonaut](https://github.com/scalapb-json/scalapb-argonaut) ⭐ 2 | 🐛 1 | 🌐 Scala | 📅 2026-11-28 - JSON and Protocol Buffer converters for ScalaPB based on [Argonaut](http://argonaut.io).
-* [FastParse](https://github.com/com-lihaoyi/fastparse) ⭐ 1,133 | 🐛 25 | 🌐 Scala | 📅 2026-08-20 - Library for defining and running parsers.
+* [FastParse](https://github.com/com-lihaoyi/fastparse) ⭐ 1,134 | 🐛 25 | 🌐 Scala | 📅 2026-08-20 - Library for defining and running parsers.
 * [scalatags](https://github.com/com-lihaoyi/scalatags) ⭐ 773 | 🐛 39 | 🌐 Scala | 📅 2025-07-11 - HTML/XML construction and rendering.
 * [uPickle](https://github.com/com-lihaoyi/upickle) ⭐ 768 | 🐛 42 | 🌐 Scala | 📅 2026-02-27 - uPickle: a simple, fast, dependency-free JSON & Binary (MessagePack) serialization library for Scala
 * [argonaut](https://github.com/argonaut-io/argonaut) ⭐ 544 | 🐛 27 | 🌐 Scala | 📅 2026-11-25 - Purely functional JSON parser and library.
 * [sconfig](https://github.com/ekrich/sconfig) ⭐ 136 | 🐛 45 | 🌐 Scala | 📅 2026-11-25 - [HOCON](https://github.com/ekrich/sconfig/blob/master/docs/original/HOCON.md) ⭐ 136 | 🐛 45 | 🌐 Scala | 📅 2026-11-25 parser.
 * [Pine](https://github.com/sparsetech/pine) ⭐ 110 | 🐛 9 | 🌐 Scala | 📅 2020-12-10 - HTML/XML parsing, manipulation and rendering.
 * [scala-json](https://github.com/MediaMath/scala-json) ⭐ 63 | 🐛 7 | 🌐 Scala | 📅 2022-01-17 - JSON parser.
-* [toml-scala](https://github.com/sparsetech/toml-scala) ⚠️ Archived - [TOML](https://github.com/toml-lang/toml) ⭐ 20,680 | 🐛 5 | 📅 2026-11-09 parser with codec derivation.
+* [toml-scala](https://github.com/sparsetech/toml-scala) ⚠️ Archived - [TOML](https://github.com/toml-lang/toml) ⭐ 20,679 | 🐛 5 | 📅 2026-11-09 parser with codec derivation.
 * [msgpack4z](https://github.com/msgpack4z/msgpack4z-native) ⭐ 5 | 🐛 2 | 🌐 Scala | 📅 2026-11-28 - Implementation of [MessagePack](https://msgpack.org/), a binary serialisation format.
 * [squiggly](https://github.com/edadma/squiggly) ⭐ 3 | 🐛 0 | 🌐 Scala | 📅 2026-08-29 - Cross-platform template language for Scala, inspired by Liquid and Hugo templates.
 
@@ -114,7 +114,7 @@
 
 ## Web Development
 
-* [sttp](https://github.com/softwaremill/sttp) ⭐ 1,505 | 🐛 24 | 🌐 Scala | 📅 2026-11-28 - HTTP Client library.
+* [sttp](https://github.com/softwaremill/sttp) ⭐ 1,505 | 🐛 25 | 🌐 Scala | 📅 2026-11-29 - HTTP Client library.
 * [snunit](https://github.com/lolgab/snunit) ⭐ 150 | 🐛 0 | 🌐 Scala | 📅 2026-11-28 - Scala Native HTTP server based on NGINX Unit.
 * [Trail](https://github.com/sparsetech/trail) ⭐ 82 | 🐛 1 | 🌐 Scala | 📅 2022-05-04 - Routing library.
 
@@ -127,7 +127,7 @@
 ## Logging
 
 * [scribe](https://github.com/outr/scribe) ⭐ 553 | 🐛 33 | 🌐 Scala | 📅 2026-11-27 - Fast and simple logging library.
-* [slogging](https://github.com/jokade/slogging) ⭐ 54 | 🐛 13 | 🌐 Scala | 📅 2020-09-17 - [Typesafe-logging](https://github.com/lightbend/scala-logging) ⭐ 924 | 🐛 28 | 🌐 Scala | 📅 2026-11-09 and [SLF4J](https://www.slf4j.org/)-compatible logging library based on macros.
+* [slogging](https://github.com/jokade/slogging) ⭐ 54 | 🐛 13 | 🌐 Scala | 📅 2020-09-17 - [Typesafe-logging](https://github.com/lightbend/scala-logging) ⭐ 925 | 🐛 28 | 🌐 Scala | 📅 2026-11-09 and [SLF4J](https://www.slf4j.org/)-compatible logging library based on macros.
 
 ## Console
 
@@ -161,4 +161,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
